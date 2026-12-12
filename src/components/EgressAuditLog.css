@@ -1,0 +1,17 @@
+.audit { container-type: inline-size; }
+.audit-scroll { height: 60vh; overflow-y: auto; }
+.audit-scroll:focus-visible { outline: 2px solid Highlight; outline-offset: 2px; }
+.audit-alert { border: 2px solid currentColor; padding: 0.5rem; }
+.audit-row {
+  display: grid;
+  grid-template-columns: 5rem 11rem minmax(6rem, 1fr) minmax(12rem, 2fr) 6rem 9rem;
+  align-items: center;
+  gap: 0.5rem;
+}
+.audit-scroll .audit-row { position: absolute; top: 0; left: 0; right: 0; }
+.audit-row--head { font-weight: 600; }
+.audit-row--blocked { font-weight: 600; }
+@container (max-width: 720px) {
+  .audit-row { grid-template-columns: 4rem 9rem minmax(5rem, 1fr) minmax(10rem, 2fr); }
+  .audit-col--wide { display: none; }
+}

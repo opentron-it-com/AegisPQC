@@ -1,0 +1,14 @@
+C:\Users\ciorica\Downloads\tron-code (24)\rust-core\target\debug\deps\serde-81fcd071660ca55f.d: C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\ciorica\Downloads\tron-code\ (24)\rust-core\target\debug\build\serde-9a935faae896125e\out/private.rs
+
+C:\Users\ciorica\Downloads\tron-code (24)\rust-core\target\debug\deps\libserde-81fcd071660ca55f.rlib: C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\ciorica\Downloads\tron-code\ (24)\rust-core\target\debug\build\serde-9a935faae896125e\out/private.rs
+
+C:\Users\ciorica\Downloads\tron-code (24)\rust-core\target\debug\deps\libserde-81fcd071660ca55f.rmeta: C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs C:\Users\ciorica\Downloads\tron-code\ (24)\rust-core\target\debug\build\serde-9a935faae896125e\out/private.rs
+
+C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\lib.rs:
+C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\integer128.rs:
+C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\mod.rs:
+C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\de.rs:
+C:\Users\ciorica\.cargo\registry\src\index.crates.io-1949cf8c6b5b557f\serde-1.0.230\src\private\ser.rs:
+C:\Users\ciorica\Downloads\tron-code\ (24)\rust-core\target\debug\build\serde-9a935faae896125e\out/private.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\ciorica\\Downloads\\tron-code (24)\\rust-core\\target\\debug\\build\\serde-9a935faae896125e\\out

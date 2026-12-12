@@ -1,0 +1,32 @@
+{
+  "name": "jvmai-desktop-ui",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 1420 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:ipc": "cargo test --manifest-path rust-core/Cargo.toml --test ipc_contract",
+    "tauri": "tauri",
+    "bundle": "npm run build && tauri build --config desktop-app/tauri.conf.json",
+    "package:windows": "powershell -ExecutionPolicy Bypass -File scripts/package-windows.ps1"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2.0.0",
+    "@tanstack/react-virtual": "^3.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.13.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.0.0",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}
